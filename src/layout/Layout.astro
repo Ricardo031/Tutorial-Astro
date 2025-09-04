@@ -1,0 +1,14 @@
+---
+import BaseHead from "../components/BaseHead.astro";
+const { title, descripcion, image = "images/teclado.png" } = Astro.props;
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <BaseHead title={title} descripcion={descripcion} image={image} />
+  </head>
+  <body>
+    <slot />
+  </body>
+</html>
